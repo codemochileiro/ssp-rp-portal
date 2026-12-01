@@ -7,3 +7,17 @@
 .crest{background:#050505 url("../img/logo-ssp.svg") center/contain no-repeat;border:0;border-radius:3px;color:transparent;font-size:0;width:58px;height:62px;flex:none}
 .footer-brand .crest{width:64px;height:58px;display:inline-block;vertical-align:middle}
 .utility-inner{height:82px}
+
+/* Galeria de imagens reais do universo SSP RP / Roblox ER:LC */
+.gallery-section{padding-top:70px;padding-bottom:78px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gallery-grid figure{margin:0;position:relative;overflow:hidden;background:#102b50;min-height:220px;aspect-ratio:16/10;box-shadow:0 7px 22px #102b5018}
+.gallery-grid figure.gallery-feature{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;min-height:460px}
+.gallery-grid img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;transition:transform .45s ease}
+.gallery-grid figure:hover img{transform:scale(1.045)}
+.gallery-grid figure:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#07182be8)}
+.gallery-grid figcaption{position:absolute;z-index:1;left:19px;right:15px;bottom:17px;color:#fff;display:flex;flex-direction:column;gap:5px}
+.gallery-grid figcaption b{font:700 16px Manrope,sans-serif}
+.gallery-grid figcaption span{font-size:10px;color:#d9e3ed;letter-spacing:.4px}
+@media(max-width:760px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-grid figure.gallery-feature{grid-column:span 2;grid-row:auto;min-height:260px;aspect-ratio:16/10}.gallery-grid figure{min-height:150px}.gallery-grid figcaption{left:12px;bottom:12px}.gallery-grid figcaption b{font-size:12px}.gallery-grid figcaption span{font-size:9px}}
+@media(max-width:390px){.gallery-grid{grid-template-columns:1fr}.gallery-grid figure.gallery-feature{grid-column:span 1}}
