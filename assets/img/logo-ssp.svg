@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-labelledby="title desc">
+<title id="title">SSP Segurança Pública</title><desc id="desc">Símbolo abstrato branco e vermelho e a inscrição Segurança Pública.</desc>
+<rect width="600" height="520" fill="#050505"/>
+<g transform="translate(70 35)">
+<path fill="#f7f7f7" d="M38 0h160v142H89c-41 0-68-24-68-59S48 0 89 0h109v142H38v-2h105c29 0 48 20 48 43s-19 43-48 43H38v-86h160v86H38z" opacity="0"/>
+<path fill="#fff" d="M44 0h153v139H104c-42 0-72-25-72-67S62 0 104 0h93v139H44v3h93c42 0 72 24 72 66s-30 67-72 67H44v-91h153v91H44z"/>
+<path fill="#ed1c24" d="M224 0h157c53 0 92 38 92 88 0 48-31 78-83 95l-166 55V88c0-50 0-88 0-88z"/>
+<path fill="#c8101d" d="M224 238l166-55c52-17 83-47 83-95v65c0 52-29 81-82 99l-167 57z"/>
+</g>
+<text x="300" y="390" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="800" text-anchor="middle">Segurança</text>
+<text x="300" y="465" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="800" text-anchor="middle">Pública</text>
+</svg>
