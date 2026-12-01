@@ -1,12 +1,1 @@
-/* A interface não armazena senhas nem tokens no navegador.
-   O login só será ativado quando a API implementar sessão segura
-   com cookie HttpOnly, Secure e SameSite. */
-const form = document.querySelector("#login-form");
-const message = document.querySelector("#login-message");
-const button = document.querySelector("#login-button");
-
-form?.addEventListener("submit", (event) => {
-  event.preventDefault();
-  message.textContent = "Portal publicado como interface inicial. A autenticação ainda precisa ser configurada na API da Square Cloud.";
-  button.blur();
-});
+const toggle=document.querySelector(".menu-toggle");const nav=document.querySelector(".nav");toggle?.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));});nav?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle?.setAttribute("aria-expanded","false");}));document.querySelector("#login-info")?.addEventListener("click",()=>{const el=document.querySelector("#login-message");if(el)el.textContent="A autenticação individual ainda não está conectada à API. Não informe senhas nesta versão pública.";});
