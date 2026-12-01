@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Portal administrativo do SSP RP.">
+  <title>Portal SSP RP</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Portal SSP RP início">
+      <span class="brand-mark">SSP</span><span><strong>SSP RP</strong><small>Sistema de Gestão Institucional</small></span>
+    </a>
+    <div class="topbar-right"><span class="status-dot"></span><span>Ambiente do portal</span></div>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <div class="eyebrow"><span class="eyebrow-line"></span> PLATAFORMA INSTITUCIONAL • ROLEPLAY</div>
+      <h1>Gestão integrada.<br><span>Organização e transparência.</span></h1>
+      <p>Um ponto central para acompanhar os módulos administrativos do SSP RP.</p>
+    </section>
+
+    <section class="login-layout" aria-labelledby="login-title">
+      <div class="feature-panel">
+        <div class="shield-icon" aria-hidden="true">✦</div>
+        <p class="panel-kicker">PORTAL SSP RP</p>
+        <h2>Controle operacional<br>em um só lugar.</h2>
+        <p class="panel-copy">Acesse os recursos administrativos autorizados para sua unidade e acompanhe as informações do servidor.</p>
+        <div class="feature-list">
+          <div><span>01</span> Gestão de efetivo</div>
+          <div><span>02</span> Processos e registros</div>
+          <div><span>03</span> Patrimônio e comunicados</div>
+        </div>
+        <div class="panel-footer">AMBIENTE FICTÍCIO DE ROLEPLAY</div>
+      </div>
+
+      <div class="login-card">
+        <div class="card-symbol">↗</div>
+        <p class="card-kicker">ÁREA RESTRITA</p>
+        <h2 id="login-title">Acessar o portal</h2>
+        <p class="muted">Entre com sua conta autorizada do SSP RP.</p>
+        <form id="login-form">
+          <label for="username">Usuário ou identificador</label>
+          <input id="username" name="username" autocomplete="username" placeholder="Informe seu usuário" required>
+          <label for="password">Senha</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+          <button id="login-button" type="submit">Entrar no portal <span>→</span></button>
+          <p id="login-message" class="message" role="status" aria-live="polite">A autenticação será habilitada após a configuração segura da API.</p>
+        </form>
+        <div class="security-note"><span>▣</span> Acesso restrito a membros autorizados.</div>
+      </div>
+    </section>
+    <footer class="footer"><span>SSP RP • Portal de Roleplay</span><span>Não representa órgão público real.</span></footer>
+  </main>
+</body>
+</html>
